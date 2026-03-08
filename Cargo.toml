@@ -1,0 +1,13 @@
+[package]
+name = "pixel-bwify"
+version = "0.1.0"
+edition = "2024"
+description = "Convert black-and-white images into true crisp pixel art"
+license = "MIT"
+repository = "https://github.com/space999978/pixel-bwify"
+
+[dependencies]
+eframe = "0.33"
+egui = "0.33"
+image = { version = "0.25", features = ["png", "jpeg", "webp"] }
+rfd = "0.15"
